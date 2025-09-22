@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Indonesia History Timeline</title>
+  <meta name="description" content="A community-curated, source-driven timeline of Indonesian history." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Indonesia History Timeline</h1>
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="Search title, summary, actors..." />
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <h2>Filters</h2>
+      <div class="filter-block">
+        <h3>Period</h3>
+        <div id="periodFilters" class="chips"></div>
+      </div>
+      <div class="filter-block">
+        <h3>Theme</h3>
+        <div id="themeFilters" class="chips"></div>
+      </div>
+      <div class="filter-block">
+        <button id="clearBtn" class="btn">Clear filters</button>
+      </div>
+      <p class="note">All facts should have citations. Click an event to see sources.</p>
+    </aside>
+
+    <section class="timeline" id="timeline">
+      <!-- Populated by script.js -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Code licensed MIT. Content licensed CC BY-SA 4.0. Built by the community.</p>
+  </footer>
+
+  <dialog id="eventDialog">
+    <div class="dialog-content">
+      <button id="dialogClose" class="dialog-close" aria-label="Close">✕</button>
+      <div id="dialogBody"></div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

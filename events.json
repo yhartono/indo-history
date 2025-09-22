@@ -1,0 +1,205 @@
+{
+  "events": [
+    {
+      "id": "sriwijaya-rise-c7",
+      "title_id": "Kemunculan Sriwijaya",
+      "title_en": "Rise of Srivijaya",
+      "summary_id": "Kemaharajaan maritim di Sumatra berkembang sekitar abad ke-7, menguasai jalur perdagangan Selat Malaka.",
+      "summary_en": "A maritime thalassocracy based in Sumatra rose around the 7th century, controlling the Malacca Strait trade routes.",
+      "start_date": "0650-01-01",
+      "precision": "circa",
+      "locations": [
+        {
+          "name": "Palembang (approx.)",
+          "lat": -2.9761,
+          "lng": 104.7754,
+          "present_country": "Indonesia"
+        }
+      ],
+      "actors": [
+        "Sriwijaya"
+      ],
+      "themes": [
+        "culture",
+        "trade",
+        "politics"
+      ],
+      "periods": [
+        "Pre-colonial"
+      ],
+      "citations": [
+        {
+          "title": "George Coedès - The Indianized States of Southeast Asia"
+        },
+        {
+          "title": "Wikipedia: Srivijaya",
+          "url": "https://en.wikipedia.org/wiki/Srivijaya"
+        }
+      ]
+    },
+    {
+      "id": "voc-charter-1602",
+      "title_id": "VOC Didirikan",
+      "title_en": "Dutch East India Company (VOC) chartered",
+      "summary_id": "VOC didirikan tahun 1602 dan mulai mendominasi perdagangan rempah di Nusantara.",
+      "summary_en": "The VOC was chartered in 1602 and would dominate spice trade in the archipelago.",
+      "date": "1602-03-20",
+      "precision": "day",
+      "locations": [
+        {
+          "name": "Amsterdam"
+        },
+        {
+          "name": "Nusantara"
+        }
+      ],
+      "actors": [
+        "VOC"
+      ],
+      "themes": [
+        "trade",
+        "colonialism",
+        "politics"
+      ],
+      "periods": [
+        "VOC/Colonial"
+      ],
+      "citations": [
+        {
+          "title": "VOC Charter (1602)"
+        },
+        {
+          "title": "Britannica: Dutch East India Company",
+          "url": "https://www.britannica.com/topic/Dutch-East-India-Company"
+        }
+      ]
+    },
+    {
+      "id": "sumpah-pemuda-1928",
+      "title_id": "Sumpah Pemuda",
+      "title_en": "Youth Pledge",
+      "summary_id": "Kongres Pemuda II melahirkan Sumpah Pemuda pada 28 Oktober 1928.",
+      "summary_en": "The Second Youth Congress produced the Youth Pledge on 28 Oct 1928.",
+      "date": "1928-10-28",
+      "precision": "day",
+      "locations": [
+        {
+          "name": "Batavia (Jakarta)"
+        }
+      ],
+      "actors": [
+        "Pemuda Indonesia"
+      ],
+      "themes": [
+        "politics",
+        "culture",
+        "identity"
+      ],
+      "periods": [
+        "National Awakening"
+      ],
+      "citations": [
+        {
+          "title": "Arsip Nasional",
+          "url": "https://anri.go.id/"
+        }
+      ]
+    },
+    {
+      "id": "proklamasi-1945",
+      "title_id": "Proklamasi Kemerdekaan",
+      "title_en": "Proclamation of Independence",
+      "summary_id": "Soekarno-Hatta membacakan teks proklamasi 17 Agustus 1945.",
+      "summary_en": "Sukarno and Hatta proclaimed independence on 17 Aug 1945.",
+      "date": "1945-08-17",
+      "precision": "day",
+      "locations": [
+        {
+          "name": "Pegangsaan Timur 56, Jakarta"
+        }
+      ],
+      "actors": [
+        "Soekarno",
+        "Hatta"
+      ],
+      "themes": [
+        "politics"
+      ],
+      "periods": [
+        "Revolution 1945–49"
+      ],
+      "citations": [
+        {
+          "title": "ANRI – Teks Proklamasi",
+          "url": "https://anri.go.id/"
+        },
+        {
+          "title": "Autobiography of Sukarno (1965)"
+        }
+      ]
+    },
+    {
+      "id": "g30s-1965",
+      "title_id": "Peristiwa 30 September 1965",
+      "title_en": "30 September 1965 events",
+      "summary_id": "Krisis politik yang berujung pada perubahan besar kekuasaan negara.",
+      "summary_en": "Political crisis leading to major shifts in state power.",
+      "date": "1965-09-30",
+      "precision": "day",
+      "locations": [
+        {
+          "name": "Jakarta & other locations"
+        }
+      ],
+      "actors": [
+        "military",
+        "political groups"
+      ],
+      "themes": [
+        "politics",
+        "conflict"
+      ],
+      "periods": [
+        "Orde Baru (early)"
+      ],
+      "citations": [
+        {
+          "title": "Multiple scholarly sources (add)"
+        }
+      ]
+    },
+    {
+      "id": "reformasi-1998",
+      "title_id": "Reformasi 1998",
+      "title_en": "Reformasi 1998",
+      "summary_id": "Gerakan reformasi menjatuhkan Orde Baru dan memulai era demokratis.",
+      "summary_en": "Reform movement ended the New Order and began the democratic era.",
+      "date": "1998-05-21",
+      "precision": "day",
+      "locations": [
+        {
+          "name": "Jakarta"
+        }
+      ],
+      "actors": [
+        "Mahasiswa",
+        "Rakyat Indonesia"
+      ],
+      "themes": [
+        "politics",
+        "democracy"
+      ],
+      "periods": [
+        "Reformasi"
+      ],
+      "citations": [
+        {
+          "title": "Contemporary reports"
+        },
+        {
+          "title": "Scholarly analyses"
+        }
+      ]
+    }
+  ]
+}
